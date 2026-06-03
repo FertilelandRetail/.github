@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="fertile-land-logo.webp" alt="Fertile Land Retail logo" width="120">
+  <img src="fertile-land-logo.png" alt="Fertile Land Retail logo" width="120">
 </p>
 
 <h1 align="center">一品良田 · Fertile Land Retail</h1>
