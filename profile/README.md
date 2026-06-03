@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://avatars.githubusercontent.com/u/281187402?s=180&v=4" alt="Fertile Land Retail logo" width="120">
+  <img src="fertile-land-logo.webp" alt="Fertile Land Retail logo" width="120">
 </p>
 
 <h1 align="center">一品良田 · Fertile Land Retail</h1>
@@ -33,4 +33,3 @@ Our current engineering work is centered on reliable retail operations:
 Most production and business repositories in this organization are private.
 Public repositories will be used only for intentionally shared tooling,
 documentation, examples, or open-source components.
-
